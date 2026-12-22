@@ -16,6 +16,7 @@ jobs:
       - name: Tap and audit all formulae
         run: |
           brew tap-new --no-git yottayoshida/tap
+          brew trust yottayoshida/tap
           cp Formula/*.rb "$(brew --repository yottayoshida/tap)/Formula/"
           for formula in Formula/*.rb; do
             name=$(basename "$formula" .rb)
