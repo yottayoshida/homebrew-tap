@@ -1,8 +1,8 @@
 class Omamori < Formula
   desc "AI Agent's Omamori — protect your system from dangerous AI CLI commands"
   homepage "https://github.com/yottayoshida/omamori"
-  url "https://github.com/yottayoshida/omamori/archive/refs/tags/v1.5.0.tar.gz"
-  sha256 "70b3f64486444013dbb22e5fb0a544aac84ffc3bcf11583dbc3f756bdb824f01"
+  url "https://github.com/yottayoshida/omamori/archive/refs/tags/v1.6.0.tar.gz"
+  sha256 "2cd7bba0f16cf9dd3bec03deb22fe53fd80fe4b5bdd8cc0cc7b615fd42c3ba7f"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
